@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Alex Chui"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: resume.qmd
+        text: Resume
+      - href: gallery.qmd
+        text: Gallery
+      - href: running.qmd
+        text: Running
+      - href: blog.qmd
+        text: Blog
+    right:
+      - icon: github
+        href: https://github.com/YOUR-USERNAME
+      - icon: envelope
+        href: mailto:your-email@example.com
+
+format:
+  html:
+    theme: sketchy
+    css: styles.css
+    toc: false
+
+execute:
+  freeze: auto

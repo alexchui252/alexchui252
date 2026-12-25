@@ -1,0 +1,6 @@
+---
+title: "Hi, I'm Alex"
+about:
+  template: jolla
+---
+Welcome to my personal site—a mix of professional work, side projects, running data, and writing.

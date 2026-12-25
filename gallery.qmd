@@ -1,0 +1,7 @@
+---
+title: "Art & Side Projects"
+---
+::: {.gallery-grid}
+![Custom tote bag](assets/gallery/project-1.webp)
+![3D-printed organizer](assets/gallery/project-2.webp)
+:::
