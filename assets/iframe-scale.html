@@ -1,0 +1,62 @@
+<script>
+function scaleIframe(iframe) {
+  const wrapper = iframe.parentElement;
+  let nativeWidth = wrapper.clientWidth;
+  let nativeHeight = 450;
+
+  try {
+    const doc = iframe.contentWindow.document;
+
+    if (doc.body) {
+      doc.body.style.margin = '0';
+      doc.body.style.overflow = 'hidden';
+    }
+
+    const metaWidth = doc.querySelector('meta[name="embed-width"]');
+    const metaHeight = doc.querySelector('meta[name="embed-height"]');
+
+    if (metaWidth && metaWidth.content) {
+      nativeWidth = parseInt(metaWidth.content, 10);
+    } else if (doc.documentElement.scrollWidth > wrapper.clientWidth) {
+      nativeWidth = doc.documentElement.scrollWidth;
+    }
+
+    if (metaHeight && metaHeight.content) {
+      nativeHeight = parseInt(metaHeight.content, 10);
+    } else {
+      nativeHeight = Math.max(
+        doc.documentElement.scrollHeight,
+        doc.body ? doc.body.scrollHeight : 0
+      );
+    }
+  } catch (e) {
+    // Fallback if cross-origin
+  }
+
+  const scale = Math.min(1, wrapper.clientWidth / nativeWidth);
+  const scaledWidth = nativeWidth * scale;
+  const leftOffset = Math.max(0, (wrapper.clientWidth - scaledWidth) / 2);
+
+  iframe.style.width = `${nativeWidth}px`;
+  iframe.style.height = `${nativeHeight + 4}px`;
+  iframe.style.transform = `scale(${scale})`;
+  iframe.style.marginLeft = `${leftOffset}px`;
+  wrapper.style.height = `${(nativeHeight + 4) * scale}px`;
+}
+
+function scaleAllIframes() {
+  document.querySelectorAll('.iframe-scale-wrapper iframe').forEach(iframe => {
+    scaleIframe(iframe);
+  });
+}
+
+document.querySelectorAll('.iframe-scale-wrapper iframe').forEach(iframe => {
+  iframe.addEventListener('load', () => {
+    scaleIframe(iframe);
+    setTimeout(() => scaleIframe(iframe), 300);
+  });
+});
+
+window.addEventListener('load', scaleAllIframes);
+window.addEventListener('resize', scaleAllIframes);
+</script>

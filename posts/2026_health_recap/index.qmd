@@ -1,0 +1,20 @@
+---
+title: "2026 Health Adventures" 
+description: "Some firsthand experience with what I've been learning in medical school" 
+date: "2026-12-23" 
+categories: \[Running, Data\] 
+image: "cover.webp" 
+draft: false 
+---
+
+
+
+![$250 cash in hand](./assets/3km_cash.jpg){width=65% fig-align="center"}
+
+
+::: {.column-page}
+<div class="iframe-scale-wrapper">
+  <iframe src="./assets/jersey_city_block.html" scrolling="no"></iframe>
+</div>
+:::
+
