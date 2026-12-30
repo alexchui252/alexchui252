@@ -2,19 +2,51 @@
 title: "2026 Health Adventures" 
 description: "Some firsthand experience with what I've been learning in medical school" 
 date: "2026-12-23" 
-categories: \[Running, Data\] 
+categories: \[Health, Data\] 
 image: "cover.webp" 
 draft: false 
 ---
 
+I started medical school at University of Nebraska Medical Center this fall in Omaha, NE. It's been a hectic ride which are stories for another time, but during the end of this year, I wanted to look back on things I learrned in the classroom that I got to experience myself.
 
+I was first diagnosed with Graves disease summer after freshman year of high school. My initial presentation was losing 12 pounds in 2 weeks with normal activity levels and having a resting heart rate of over 100 for a day before getting checked out. They figured it out pretty fast despite the fact I was not between 20 and 50 years old and not a female. But the diagnosis is easily confirmed by a blood test. Thankfully, my data-loving high school self had the foresight to start cataloging my data for my current self to enjoy playing with.
+
+::: {.column-page}
+<div class="iframe-scale-wrapper">
+  <iframe src="./assets/thyroid_dashboard.html" scrolling="no"></iframe>
+</div>
+:::
+
+Quick pathophysiology of Graves disease: As part of the immune system's development, central tolerance is the process by which new T and B cell receptors are screened for binding to self-antigens and eliminated to avoid causing an autoimmune reaction. The self-antigen implicated in Graves disease is part of the thyroid stimulating hormone (TSH aka thyrotropin) receptor, likely the [extracellular domain A-subunit](https://pmc.ncbi.nlm.nih.gov/articles/PMC151066/), which is shed into the blood. When central tolerance fails to eliminate self-targeting lymphocytes, B cells that bind part of the TSH receptor and are stimulated by helper T cells that also bind part of the TSH receptor produce an autoantibody called thyroid stimulating immunoglobulin (TSI). TSI binds to TSH receptors on thyroid cell membranes, stimulating thyroid hormone synthesis and thyroid gland growth.
+
+Given my clinical presentation of unexplained weight loss and tachycardia (I lacked other symptoms like sweating, enlarged goiter, or eye changes), blood tests measuring my TSH and thyroid hormone levels indicated I had hyperthyroidism and an additional test for detecting the presence of TSI in my blood confirmed the cause as Graves disease.
+
+Hopefully by the end of medical school, I'll finally remember the pattern of blood test results for a thyroid panel in Graves disease. Thyrotropin-releasing hormone (TRH) is produced by the hypothalamus which stimulates the production of TSH by the pituitary gland, which in turn stimulates thyroid cells to produce T4 and T3 hormones, which are part of a negative feedback loop regulating the production of TRH and TSH. T3 is the active thyroid hormone that stimulates cell metabolism while T4 is the inactive form converted to T3 by removing an iodine atom. 
+
+When TSI bypasses normal thyroid hormone production regulation by directly stimulating TSH receptors, excess thyroid hormones T4 and T3 are produced. These in turn downregulate the production of TSH so low TSH and high T4 and T3 are the expected blood tests results in active Graves disease. 
+
+After this diagnosis, I was put on some high dose of methimazole (unfortunately I don't have my initial treatment records except for a TSI of 390% of the normal value, not included in the above dashboard) and my symptoms resolved quickly. I was advised to avoid strenuous exercise until my thyroid hormones were stabilized by a month or 2 later. I was already thinking about medical school at the time and my doctor cautioned me that stress was a possible trigger of a hyperthyroid flare while I was still on medication (more on that later).
+
+Throughout high school, I was diligent about medication adherence and my dose was tapered all the way to 2.5mg every other day, meaning I was cutting 5mg pills in half. I never felt that my diagnosis prevented or negatively impacted my daily life or physical activity. I was mediocre at badminton during the second half of high school, broke a 6 minute mile after months of training, and intermittently worked on weights at home. 
+
+During undergrad, which started in the height of COVID, I moved to Connecticut and became less adherent to my medication as it seemed so minimal to me. I was hoping that I would "grow out of" Graves disease aka achieve remission, which I was told was possible but unlikely. For some reason, I don't have any records of TSI test results since my initial presentation. So like any aspiring physician, I was a terrible patient and was lost to follow up for about 3 years while not taking my medication. I felt fine and had even started long-distance running without any issues. When I got a check-up again in Oct 2023, blood tests showed my thyroid hormone were within normal range, but my TSH of 0.03 uIU/L was low. I think I started taking my medication again, but fell off not long after. Another check up 5 months later showed my TSH and thyroid hormones in range but a TSI of 5.91 IU/L indicated I still had subclinical hyperthyroidism. I stayed off medication again.
+
+By the beginning of 2026, 2 years later, I knew I was moving to Omaha by August, so I was trying to pack in as many running and cycling adventures with friends before then. Throughout the months of training for the Jersey City Marathon, I was feeling more and more fatigued. After a successful sub-3 race, the fatigue continued to increase in May and I attributed it to post-race effects, extra socializing, and some stress about the impending move. I also noticed my Garmin watch showing my resting heart rate as increasing from the low 50s to the 60s since January.
+
+It was not until I was on a bike ride with my friend Liz and I described this series of events again in full that I finally put 2 and 2 together that I might be having a hyperthyroid flare [pretty close to what my endocrinologist predicted almost 9 years prior].
+
+My next available appointment with my endocrinologist was a week later and I didn't have a local PCP. I got access to telehealth through DoctorOnDemand who put in an order for TSH and thyroid hormones. I got into a lab that Saturday and had results by the next day: almost non-existent TSH (0.005 uIU/L) and free T4 (3.05 ng/dl) 1.72 times greater than the upper normal limit. Definitely consistent with a hyperthyroid flare (according to my _expert_ opinion).
+
+I expected that my endocrinologist would recommend I restart my medication and I was curious what the dosing would be. I figured that the guidelines for physicians to follow so I Googled it and found the ["2022 Update on Clinical Management of Graves’ Disease and Thyroid Eye Disease"](https://pmc.ncbi.nlm.nih.gov/articles/PMC9174594/). 
+
+"10–20mg daily if free T4 is 1.5–2 times the upper limit of normal"
+
+As my free T4 was 1.72 time the upper limit of normal, I decided on 10mg methimazole per day until I saw my endocrinologist who agreed with this course of treatment. Since then, I have been re-checking blood tests about every 8 weeks and decreased my dose down to 2.5mg every other day. I thought it was pretty cool that, for a known diagnosis and relatively straightforward case without a lot of other symptoms or comorbidities to manage, understanding treatment guidelines was pretty doable.
+
+On the other hand, the more extensive (2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis)[https://journals.sagepub.com/doi/10.1089/thy.2016.0229] was not as light reading. At my most recent check-up on Dec 11, my TSI tested within normal range at 0.33 IU/L for the first time in my recorded history, so the possibility of remission comes to mind, although I was told early on that long-term remission is not very likely. Remission can be defined as normal serum TSH, T4 and T3 after a year without medication. Chances of achieving remission vary according to many factors, but seem to generally be less than 50%. Patients who achieve [euthyroidism]{.tip data-tooltip="normal thyroid function"} with medication after 12-18 months may stop medication with continued blood test monitoring to check that thyroid blood levels remain normal. The 
 
 ![$250 cash in hand](./assets/3km_cash.jpg){width=65% fig-align="center"}
 
 
-::: {.column-page}
-<div class="iframe-scale-wrapper">
-  <iframe src="./assets/jersey_city_block.html" scrolling="no"></iframe>
-</div>
-:::
+
 
