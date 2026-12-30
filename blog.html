@@ -223,7 +223,7 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="JTVDJTVCSGVhbHRoJTJDJTIwRGF0YSU1QyU1RA==" data-listing-date-sort="1797984000000" data-listing-file-modified-sort="1798597705970" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1319">
+<div class="quarto-post image-right" data-index="0" data-categories="JTVDJTVCSGVhbHRoJTJDJTIwRGF0YSU1QyU1RA==" data-listing-date-sort="1797984000000" data-listing-file-modified-sort="1798599813295" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1319">
 <div class="thumbnail"><a href="./posts/2026_health_recap/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026_health_recap/cover.webp" class="thumbnail-image">
@@ -247,7 +247,7 @@ Dec 23, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="JTVDJTVCUnVubmluZyUyQyUyMERhdGElNUMlNUQ=" data-listing-date-sort="1797897600000" data-listing-file-modified-sort="1798597706045" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1441">
+<div class="quarto-post image-right" data-index="1" data-categories="JTVDJTVCUnVubmluZyUyQyUyMERhdGElNUMlNUQ=" data-listing-date-sort="1797897600000" data-listing-file-modified-sort="1798599813371" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1441">
 <div class="thumbnail"><a href="./posts/2026_running_recap/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/2026_running_recap/cover.webp" class="thumbnail-image">
@@ -274,6 +274,76 @@ Dec 22, 2026
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->
+<script>
+function scaleIframe(iframe) {
+  const wrapper = iframe.closest('.iframe-scale-wrapper');
+  if (!wrapper || wrapper.clientWidth === 0) return;
+
+  const wrapperWidth = wrapper.clientWidth;
+  let nativeWidth = wrapperWidth;
+  let nativeHeight = 450;
+
+  try {
+    const doc = iframe.contentWindow.document;
+
+    if (doc.body) {
+      doc.body.style.margin = '0';
+      doc.body.style.overflow = 'hidden';
+    }
+
+    const metaWidth = doc.querySelector('meta[name="embed-width"]');
+    const metaHeight = doc.querySelector('meta[name="embed-height"]');
+
+    if (metaWidth && metaWidth.content) {
+      nativeWidth = parseInt(metaWidth.content, 10);
+    }
+
+    // Set width before measuring so responsive layouts compute height at the target width
+    iframe.style.width = `${nativeWidth}px`;
+
+    if (!metaWidth && doc.documentElement.scrollWidth > nativeWidth) {
+      nativeWidth = doc.documentElement.scrollWidth;
+      iframe.style.width = `${nativeWidth}px`;
+    }
+
+    if (metaHeight && metaHeight.content) {
+      nativeHeight = parseInt(metaHeight.content, 10);
+    } else {
+      nativeHeight = doc.body
+        ? doc.body.scrollHeight
+        : doc.documentElement.scrollHeight;
+    }
+  } catch (e) {
+    // Fallback if cross-origin
+    iframe.style.width = `${nativeWidth}px`;
+  }
+
+  const scale = Math.min(1, wrapperWidth / nativeWidth);
+  const scaledWidth = nativeWidth * scale;
+  const leftOffset = Math.max(0, (wrapperWidth - scaledWidth) / 2);
+
+  iframe.style.height = `${nativeHeight + 4}px`;
+  iframe.style.transform = `scale(${scale})`;
+  iframe.style.marginLeft = `${leftOffset}px`;
+  wrapper.style.height = `${(nativeHeight + 4) * scale}px`;
+}
+
+function scaleAllIframes() {
+  document.querySelectorAll('.iframe-scale-wrapper iframe').forEach(iframe => {
+    scaleIframe(iframe);
+  });
+}
+
+document.querySelectorAll('.iframe-scale-wrapper iframe').forEach(iframe => {
+  iframe.addEventListener('load', () => {
+    scaleIframe(iframe);
+    setTimeout(() => scaleIframe(iframe), 300);
+  });
+});
+
+window.addEventListener('load', scaleAllIframes);
+window.addEventListener('resize', scaleAllIframes);
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
