@@ -48,4 +48,35 @@ figure figcaption,
   display: block;
 }
 
+.tip {
+  border-bottom: 1.5px dotted #495057;
+  cursor: help;
+  position: relative;
+}
+
+.tip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #212529;
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  padding: 6px 10px;
+  border-radius: 6px;
+  width: max-content;
+  max-width: 240px;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  z-index: 100;
+}
+
+.tip:hover::after {
+  opacity: 1;
+}
 

@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8f95072433b2ec35d58aeb15b91bcd06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-4bd3f600e521dcab9ad96e855372e9f6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -218,72 +218,6 @@ ul.task-list li input[type="checkbox"] {
 <p>Or at least that’s what I thought. Looking back at the 16 weeks before my unofficial half marathon PR, I averaged 20-30 miles/week pretty consistently and there was actually some speed work mixed in too. On race day, I decided on a conservative goal of 1:30 with an aggressive goal of 1:25. I would also try negative splitting for the first time in my life. I held 6:30s very patiently, gauging how I was feeling, and waited until mile 9 to make a move down to 6:15s. I kept that up all until the last mile when my calves threatened to cramp up so I relaxed back to 6:30 with a final time of 1:23:40 (6:24/mile). This is 2 seconds shaved off of my last half marathon PR in 2024. While not a significant change, I was very surprised I hadn’t lost as much ground as I thought I had.</p>
 <p>since i really started running in 2021, been adding every year guess the lapse in running since like may and then really since October was probably jarring and concerning to me because you can see in the cumulative mileage graph that each year I was adding more and more And I was ahead of 2025 until August. So with the big move to a new place and back to school, it probably was getting me down mentally that my running progress was not on the rise for a while like 6 months. Like even though I was taking a step forward in my professional life, my running took a step backward. Disappointment? From the expectation or hope that everything in my life gets better each year? Well I think theres a big part of me who likes self improvement in general but I guess like my 2 gap years felt a little stagnant waiting for the next step So it’s wanting to make up for lost time/also really wanting to not be overwhelmed by med school and doing it all at the same time, nothing falling through the cracks</p>
 <p>I don’t think I have to look back at this somewhat turbulent year and dwell on how the processes I went through didn’t feel as good as I wanted them to or swell with pride that everything was a success because I hit my milestones. Both of these are true and it’s a little comforting that when I make plans toward a goal, they can sort of all hit the fan, but as long as I don’t give up, I’ll still be getting closer to where I want to be. And it never hurts to put some numbers together and get an objective, data-driven look at reality combined with my subjective memory.</p>
-<script>
-function scaleIframe(iframe) {
-  const wrapper = iframe.parentElement;
-  let nativeWidth = wrapper.clientWidth;
-  let nativeHeight = 450; // Fallback
-
-  try {
-    const doc = iframe.contentWindow.document;
-
-    if (doc.body) {
-      doc.body.style.margin = '0';
-      doc.body.style.overflow = 'hidden';
-    }
-
-    // 1. Check if the HTML file declares its own preferred width/height
-    const metaWidth = doc.querySelector('meta[name="embed-width"]');
-    const metaHeight = doc.querySelector('meta[name="embed-height"]');
-
-    if (metaWidth && metaWidth.content) {
-      nativeWidth = parseInt(metaWidth.content, 10);
-    } else if (doc.documentElement.scrollWidth > wrapper.clientWidth) {
-      // Fallback: use the file's natural content width if no meta tag is present
-      nativeWidth = doc.documentElement.scrollWidth;
-    }
-
-    if (metaHeight && metaHeight.content) {
-      nativeHeight = parseInt(metaHeight.content, 10);
-    } else {
-      nativeHeight = Math.max(
-        doc.documentElement.scrollHeight,
-        doc.body ? doc.body.scrollHeight : 0
-      );
-    }
-  } catch (e) {
-    // Fallback if cross-origin
-  }
-
-  const scale = Math.min(1, wrapper.clientWidth / nativeWidth);
-  const scaledWidth = nativeWidth * scale;
-  const leftOffset = Math.max(0, (wrapper.clientWidth - scaledWidth) / 2);
-
-  iframe.style.width = `${nativeWidth}px`;
-  iframe.style.height = `${nativeHeight + 4}px`;
-  iframe.style.transform = `scale(${scale})`;
-  iframe.style.marginLeft = `${leftOffset}px`;
-  wrapper.style.height = `${(nativeHeight + 4) * scale}px`;
-
-}
-
-function scaleAllIframes() {
-  document.querySelectorAll('.iframe-scale-wrapper iframe').forEach(iframe => {
-    scaleIframe(iframe);
-  });
-}
-
-document.querySelectorAll('.iframe-scale-wrapper iframe').forEach(iframe => {
-  iframe.addEventListener('load', () => {
-    scaleIframe(iframe);
-    // Re-measure after dynamic libraries (like Plotly/Leaflet) finish rendering
-    setTimeout(() => scaleIframe(iframe), 300);
-  });
-});
-
-window.addEventListener('load', scaleAllIframes);
-window.addEventListener('resize', scaleAllIframes);
-</script>
 
 
 
@@ -361,7 +295,7 @@ window.addEventListener('resize', scaleAllIframes);
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/alexchui252\.github\.io\/alexchui252\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
