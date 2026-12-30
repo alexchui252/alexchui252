@@ -1,7 +1,10 @@
 <script>
 function scaleIframe(iframe) {
-  const wrapper = iframe.parentElement;
-  let nativeWidth = wrapper.clientWidth;
+  const wrapper = iframe.closest('.iframe-scale-wrapper');
+  if (!wrapper || wrapper.clientWidth === 0) return;
+
+  const wrapperWidth = wrapper.clientWidth;
+  let nativeWidth = wrapperWidth;
   let nativeHeight = 450;
 
   try {
@@ -17,27 +20,32 @@ function scaleIframe(iframe) {
 
     if (metaWidth && metaWidth.content) {
       nativeWidth = parseInt(metaWidth.content, 10);
-    } else if (doc.documentElement.scrollWidth > wrapper.clientWidth) {
+    }
+
+    // Set width before measuring so responsive layouts compute height at the target width
+    iframe.style.width = `${nativeWidth}px`;
+
+    if (!metaWidth && doc.documentElement.scrollWidth > nativeWidth) {
       nativeWidth = doc.documentElement.scrollWidth;
+      iframe.style.width = `${nativeWidth}px`;
     }
 
     if (metaHeight && metaHeight.content) {
       nativeHeight = parseInt(metaHeight.content, 10);
     } else {
-      nativeHeight = Math.max(
-        doc.documentElement.scrollHeight,
-        doc.body ? doc.body.scrollHeight : 0
-      );
+      nativeHeight = doc.body
+        ? doc.body.scrollHeight
+        : doc.documentElement.scrollHeight;
     }
   } catch (e) {
     // Fallback if cross-origin
+    iframe.style.width = `${nativeWidth}px`;
   }
 
-  const scale = Math.min(1, wrapper.clientWidth / nativeWidth);
+  const scale = Math.min(1, wrapperWidth / nativeWidth);
   const scaledWidth = nativeWidth * scale;
-  const leftOffset = Math.max(0, (wrapper.clientWidth - scaledWidth) / 2);
+  const leftOffset = Math.max(0, (wrapperWidth - scaledWidth) / 2);
 
-  iframe.style.width = `${nativeWidth}px`;
   iframe.style.height = `${nativeHeight + 4}px`;
   iframe.style.transform = `scale(${scale})`;
   iframe.style.marginLeft = `${leftOffset}px`;

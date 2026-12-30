@@ -27,7 +27,7 @@ format:
     theme: sketchy
     css: styles.css
     toc: false
-    include-after-body: iframe-scale.html
+    include-after-body: assets/iframe-scale.html
 
 execute:
   freeze: auto

@@ -41,6 +41,10 @@ figure figcaption,
   position: relative;
 }
 
+.iframe-scale-wrapper > p {
+  margin: 0;
+}
+
 .iframe-scale-wrapper iframe {
   border: none;
   overflow: hidden;
